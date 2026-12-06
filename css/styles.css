@@ -1,4 +1,7 @@
-*, html {
+/* Reset default spacing and include borders in width/height */
+*,
+*::before,
+*::after {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -6,43 +9,66 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #0d263e;
 }
 
+/* Top navigation bar */
 .navbar {
     display: flex;
     justify-content: space-between;
-    padding: 15px 30px;
     align-items: center;
-    background-color: snow;
-    border-bottom: 1px solid black;
+    padding: 18px 40px;
+    background-color: #ffffff;
+    border-bottom: 1.5px groove #bae6fd;
 }
 
 .logo img {
-    height: 50px;
+    height: 48px;
+    display: block;
 }
 
+/* Links and button on the right */
 .nav-links {
     display: flex;
-    gap: 20px;
-    list-style-type: none;   
+    align-items: center;
+    gap: 32px;
+    list-style-type: none;
 }
 
 .nav-links a {
     text-decoration: none;
-    font-weight: bold;
-    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    color: #0d263e; /* Navy blue */
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .nav-links a:hover {
-    color: #007BFF;                 /* highlight on hover */
+    color: #1d6fa5;
+    border-bottom-color: #bae6fd; /* Baby blue hover underline */
 }
 
-.nav-links li {
-    border-right: 2px solid black;
-    padding-right: 10px;
-    margin-right: 5px;
+/* Active page underline */
+.nav-links a.active {
+    font-weight: 600;
+    border-bottom: 2px solid #0d263e;
 }
 
-.nav-links li:last-child {
-    border: none;
+/* Navy Book Appointment button */
+.nav-links a.btn-book {
+    background-color: #0d263e;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border-bottom: none;
+}
+
+.nav-links a.btn-book:hover {
+    background-color: #163a5c;
+    color: #e0f2fe; /* Baby blue text highlight */
+    border-bottom: none;
 }
