@@ -3,26 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hospital Website</title>
+    <meta name="description" content="Compassionate, patient-first care for you and your family at MediCore Hospital.">
+    <title>MediCore Hospital | Your Health, Our Priority</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <nav class="navbar">
-    <div class="logo">
-        <a href="index.html">
-            <img src="logo.png" alt="Hospital Logo">
-        </a>
-    </div>
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="departments.html">Departments</a></li>
-        <li><a href="doctors.html">Doctors</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-    
-    <script src="js/script.js"></script>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="MediCore Hospital home">
+                <span class="brand-mark" aria-hidden="true">+</span>
+                <span class="brand-copy">
+                    <span class="brand-name">MediCore</span>
+                    <span class="brand-type">HOSPITAL</span>
+                </span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">Compassionate care. Close to you.</p>
+                    <h1 id="hero-title">Your Health,<br>Our Priority</h1>
+                    <p class="hero-description">Good care starts with feeling heard. At MediCore Hospital, we make time for you, your questions and the people you love.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="contact.html">Book an Appointment</a>
+                        <a class="button button-secondary" href="services.html">Explore Our Services</a>
+                    </div>
+                    <p class="reassurance">Here for your family. Here for your peace of mind.</p>
+                </div>
+                <figure class="hero-visual">
+                    <img
+                        src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                        alt="A doctor speaking with a patient during a consultation"
+                        fetchpriority="high">
+                    <figcaption>Illustrative imagery · fictional care setting</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
