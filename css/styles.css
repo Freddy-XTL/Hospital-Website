@@ -72,3 +72,29 @@ body {
     color: #e0f2fe; /* Baby blue text highlight */
     border-bottom: none;
 }
+
+/* About Section */
+
+.about-hero {
+    background-color: #bae6fd;
+    padding: 60px 120px 100px;
+}
+
+.about-hero-page-label {
+    font-size: 18px;
+    font-weight: 550;
+    margin-bottom: 60px;
+    word-spacing: 8px;
+}
+
+.about-hero-title {
+    font-size: 70px;
+    font-weight: bolder;
+    line-height: 100px;
+}
+
+.about-hero-description {
+    padding-top: 30px;
+    font-size: 30px;
+    margin-right: 350px;
+}
