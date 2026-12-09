@@ -149,3 +149,56 @@ body {
   border-radius: 12px;
   display: block;
 }
+
+.about-story-section {
+    padding: 60px 30px;
+}
+
+.about-guide-section {
+    background-color: #dceaf3;
+    padding: 60px 120px 100px;
+}
+.about-guide-heading {
+  font-size: 30px;
+  line-height: 1.2;
+  color: #102436;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.about-guide-container {
+    display: flex;
+}
+
+.about-guide-box {
+    display: flex;
+    gap: 20px;
+}
+
+.about-guide-box-1 {
+    padding: 30px 50px 50px 50px;
+    background-color: #0d263e;
+    color: white;
+    border-radius: 6px;
+}
+
+.about-guide-box-1 h3 {
+    margin-bottom: 20px;
+}
+
+.about-guide-box-2 {
+    padding: 30px 50px 50px 50px;
+    background-color: #0d263e;
+    color: white;
+    border-radius: 6px;
+}
+
+.about-guide-box-2 h3 {
+    margin-bottom: 20px;
+}
+
+.about-guide-box-mini-heading {
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+
