@@ -1,19 +1,34 @@
-/* Reset default spacing and include borders in width/height */
+
+/* =========================================
+   1. GENERAL STYLING
+========================================= */
+
+/* Reset default spacing */
 *,
 *::before,
 *::after {
-    padding: 0;
     margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
+/* General body styling */
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #ffffff;
     color: #0d263e;
+    overflow-x: hidden;
 }
 
-/* Top navigation bar */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -23,41 +38,43 @@ body {
     border-bottom: 1.5px groove #bae6fd;
 }
 
+/* Logo */
 .logo img {
     height: 48px;
     display: block;
 }
 
-/* Links and button on the right */
+/* Navigation links */
 .nav-links {
     display: flex;
     align-items: center;
     gap: 32px;
-    list-style-type: none;
+    list-style: none;
 }
 
 .nav-links a {
     text-decoration: none;
     font-size: 15px;
     font-weight: 500;
-    color: #0d263e; /* Navy blue */
+    color: #0d263e;
     padding-bottom: 4px;
     border-bottom: 2px solid transparent;
-    transition: color 0.2s ease, border-color 0.2s ease;
+    transition: 0.2s ease;
 }
 
+/* Hover effect */
 .nav-links a:hover {
     color: #1d6fa5;
-    border-bottom-color: #bae6fd; /* Baby blue hover underline */
+    border-bottom-color: #bae6fd;
 }
 
-/* Active page underline */
+/* Active page */
 .nav-links a.active {
     font-weight: 600;
     border-bottom: 2px solid #0d263e;
 }
 
-/* Navy Book Appointment button */
+/* Book appointment button */
 .nav-links a.btn-book {
     background-color: #0d263e;
     color: #ffffff;
@@ -69,11 +86,33 @@ body {
 
 .nav-links a.btn-book:hover {
     background-color: #163a5c;
-    color: #e0f2fe; /* Baby blue text highlight */
+    color: #e0f2fe;
     border-bottom: none;
 }
 
-/* About Section */
+/* Hamburger menu button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* Hamburger menu lines */
+.menu-toggle span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: #0d263e;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+
+/* =========================================
+   3. ABOUT HERO SECTION
+========================================= */
 
 .about-hero {
     background-color: #bae6fd;
@@ -90,80 +129,89 @@ body {
 .about-hero-title {
     font-size: 70px;
     font-weight: bolder;
-    line-height: 100px;
+    line-height: 1.4;
 }
 
 .about-hero-description {
     padding-top: 30px;
     font-size: 28px;
     margin-right: 350px;
+    line-height: 1.5;
 }
 
-.about-story-section {
-  padding: 60px 30px;
-  border-top: 1px solid #e8eef2;
-}
 
-.about-story-container {
-  max-width: 1500px;
-  margin: 0 90px;
-  display: flex;
-  align-items: center;
-  gap: 50px;
-}
-
-.about-story-left {
-  width: 50%;
-}
-
-.about-story-eyebrow {
-  font-size: 15px;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: #3b4f61;
-  margin-bottom: 16px;
-}
-
-.about-story-heading {
-  font-size: 40px;
-  line-height: 1.2;
-  color: #102436;
-  margin-top: 0;
-  margin-bottom: 24px;
-}
-
-.about-story-left p {
-  font-size: 20px;
-  line-height: 1.6;
-  color: #475867;
-  margin-bottom: 20px;
-}
-
-.about-story-right {
-  width: 50%;
-}
-
-.about-story-right img {
-  width: 100%;
-  border-radius: 12px;
-  display: block;
-}
+/* =========================================
+   4. OUR STORY SECTION
+========================================= */
 
 .about-story-section {
     padding: 60px 30px;
+    border-top: 1px solid #e8eef2;
 }
+
+.about-story-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Left side */
+.about-story-left {
+    width: 50%;
+}
+
+.about-story-eyebrow {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #3b4f61;
+    margin-bottom: 16px;
+}
+
+.about-story-heading {
+    font-size: 40px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
+}
+
+.about-story-left p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #475867;
+    margin-bottom: 20px;
+}
+
+/* Right side */
+.about-story-right {
+    width: 50%;
+}
+
+.about-story-right img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+
+/* =========================================
+   5. MISSION AND VISION SECTION
+========================================= */
 
 .about-guide-section {
     background-color: #dceaf3;
     padding: 60px 120px 100px;
 }
+
 .about-guide-heading {
-  font-size: 30px;
-  line-height: 1.2;
-  color: #102436;
-  margin-top: 0;
-  margin-bottom: 24px;
+    font-size: 30px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
 }
 
 .about-guide-container {
@@ -173,12 +221,15 @@ body {
 .about-guide-box {
     display: flex;
     gap: 20px;
+    width: 100%;
 }
 
+/* Mission card */
 .about-guide-box-1 {
-    padding: 30px 50px 50px 50px;
+    flex: 1;
+    padding: 30px 50px 50px;
     background-color: #0d263e;
-    color: white;
+    color: #ffffff;
     border-radius: 6px;
 }
 
@@ -186,10 +237,12 @@ body {
     margin-bottom: 20px;
 }
 
+/* Vision card */
 .about-guide-box-2 {
-    padding: 30px 50px 50px 50px;
+    flex: 1;
+    padding: 30px 50px 50px;
     background-color: #0d263e;
-    color: white;
+    color: #ffffff;
     border-radius: 6px;
 }
 
@@ -197,23 +250,28 @@ body {
     margin-bottom: 20px;
 }
 
+/* Small headings */
 .about-guide-box-mini-heading {
     font-size: 10px;
     margin-bottom: 20px;
+    letter-spacing: 1px;
 }
 
-/* About story section */
+
+/* =========================================
+   6. OUR VALUES SECTION
+========================================= */
 
 .about-values-section {
     background-color: #ffffff;
     padding: 60px 120px 100px;
 }
+
 .about-values-heading {
-  font-size: 30px;
-  line-height: 1.2;
-  color: #102436;
-  margin-top: 0;
-  margin-bottom: 24px;
+    font-size: 30px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
 }
 
 .about-values-container {
@@ -221,51 +279,21 @@ body {
 }
 
 .about-values-box {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 20px;
+    width: 100%;
 }
 
-.about-values-box-1 {
-    padding: 30px 10px 10px 50px;
+/* Individual value cards */
+.about-values-card {
+    padding: 30px;
     background-color: #343e47;
-    color: white;
+    color: #ffffff;
     border-radius: 6px;
 }
 
-.about-values-box-1 h3 {
-    margin-bottom: 20px;
-}
-
-.about-values-box-2 {
-    padding: 30px 50px 50px 50px;
-    background-color: #343e47;
-    color: white;
-    border-radius: 6px;
-}
-
-.about-values-box-2 h3 {
-    margin-bottom: 20px;
-}
-
-.about-values-box-3 {
-    padding: 30px 50px 50px 50px;
-    background-color: #343e47;
-    color: white;
-    border-radius: 6px;
-}
-
-.about-values-box-3 h3 {
-    margin-bottom: 20px;
-}
-
-.about-values-box-4 {
-    padding: 30px 50px 50px 50px;
-    background-color: #343e47;
-    color: white;
-    border-radius: 6px;
-}
-
-.about-values-box-4 h3 {
+.about-values-card h3 {
     margin-bottom: 20px;
 }
 
@@ -274,7 +302,11 @@ body {
     margin-bottom: 20px;
 }
 
-/* Difference in the details section */
+
+/* =========================================
+   7. DIFFERENCE IN THE DETAILS SECTION
+========================================= */
+
 .about-difference-in-details-section {
     background-color: #e2effa;
     padding: 80px 120px;
@@ -288,17 +320,20 @@ body {
     gap: 60px;
 }
 
+/* Left image */
 .about-details-left {
     width: 45%;
 }
 
 .about-details-left img {
     width: 100%;
+    height: auto;
     border-radius: 12px;
     display: block;
     object-fit: cover;
 }
 
+/* Right content */
 .about-details-right {
     width: 55%;
 }
@@ -329,4 +364,357 @@ body {
     font-size: 16px;
     line-height: 1.5;
     color: #475867;
+}
+
+
+/* =========================================
+   8. TABLET RESPONSIVENESS
+   Screens up to 1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 18px 25px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-links a.btn-book {
+        padding: 10px 14px;
+    }
+
+    /* Hero */
+    .about-hero {
+        padding: 55px 60px 80px;
+    }
+
+    .about-hero-title {
+        font-size: 55px;
+        line-height: 1.2;
+    }
+
+    .about-hero-description {
+        font-size: 22px;
+        margin-right: 100px;
+    }
+
+    /* Story */
+    .about-story-container {
+        gap: 30px;
+    }
+
+    .about-story-heading {
+        font-size: 32px;
+    }
+
+    .about-story-left p {
+        font-size: 17px;
+    }
+
+    /* Mission and vision */
+    .about-guide-section,
+    .about-values-section {
+        padding: 60px;
+    }
+
+    .about-guide-box-1,
+    .about-guide-box-2 {
+        padding: 30px;
+    }
+
+    /* Values */
+    .about-values-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Details */
+    .about-difference-in-details-section {
+        padding: 60px;
+    }
+
+    .about-details-container {
+        gap: 35px;
+    }
+
+    .about-details-heading {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =========================================
+   9. MOBILE RESPONSIVENESS
+   Screens up to 768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        position: relative;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .logo img {
+        height: 42px;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide navigation links by default */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        padding-top: 15px;
+    }
+
+    /* Show navigation when menu is clicked */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 5px;
+        font-size: 15px;
+        border-bottom: 1px solid #e8eef2;
+    }
+
+    .nav-links a.active {
+        border-bottom: 2px solid #0d263e;
+    }
+
+    .nav-links a.btn-book {
+        text-align: center;
+        margin-top: 12px;
+        padding: 13px;
+        border-radius: 8px;
+    }
+
+
+    /* Hero */
+    .about-hero {
+        padding: 45px 25px 60px;
+    }
+
+    .about-hero-page-label {
+        font-size: 13px;
+        margin-bottom: 35px;
+        word-spacing: 5px;
+    }
+
+    .about-hero-title {
+        font-size: clamp(36px, 8vw, 50px);
+        line-height: 1.15;
+    }
+
+    .about-hero-description {
+        font-size: 17px;
+        line-height: 1.6;
+        margin-right: 0;
+        padding-top: 20px;
+    }
+
+
+    /* Story */
+    .about-story-section {
+        padding: 45px 25px;
+    }
+
+    .about-story-container {
+        flex-direction: column;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .about-story-left,
+    .about-story-right {
+        width: 100%;
+    }
+
+    .about-story-eyebrow {
+        font-size: 13px;
+    }
+
+    .about-story-heading {
+        font-size: 30px;
+    }
+
+    .about-story-heading br {
+        display: none;
+    }
+
+    .about-story-left p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .about-story-right img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* Mission and vision */
+    .about-guide-section {
+        padding: 45px 25px;
+    }
+
+    .about-guide-heading {
+        font-size: 27px;
+    }
+
+    .about-guide-container {
+        display: block;
+    }
+
+    .about-guide-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-guide-box-1,
+    .about-guide-box-2 {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .about-guide-box-1 h3,
+    .about-guide-box-2 h3 {
+        font-size: 21px;
+        margin-bottom: 15px;
+    }
+
+
+    /* Values */
+    .about-values-section {
+        padding: 45px 25px;
+    }
+
+    .about-values-heading {
+        font-size: 27px;
+    }
+
+    .about-values-box {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .about-values-card {
+        padding: 25px;
+    }
+
+    .about-values-card h3 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .about-values-box-mini-heading {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+
+    /* Difference in details */
+    .about-difference-in-details-section {
+        padding: 45px 25px;
+    }
+
+    .about-details-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-details-left,
+    .about-details-right {
+        width: 100%;
+    }
+
+    .about-details-left img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-details-heading {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .about-details-item {
+        margin-bottom: 22px;
+    }
+
+    .about-details-item h3 {
+        font-size: 17px;
+    }
+
+    .about-details-item p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   10. SMALL MOBILE SCREENS
+   Screens up to 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* Hero */
+    .about-hero {
+        padding: 40px 20px 50px;
+    }
+
+    .about-hero-title {
+        font-size: 36px;
+    }
+
+    .about-hero-description {
+        font-size: 16px;
+    }
+
+    /* Section spacing */
+    .about-story-section,
+    .about-guide-section,
+    .about-values-section,
+    .about-difference-in-details-section {
+        padding: 40px 20px;
+    }
+
+    /* Headings */
+    .about-story-heading {
+        font-size: 27px;
+    }
+
+    .about-guide-heading,
+    .about-values-heading {
+        font-size: 24px;
+    }
+
+    .about-details-heading {
+        font-size: 25px;
+    }
+
 }
