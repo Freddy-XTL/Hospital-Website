@@ -273,3 +273,60 @@ body {
     font-size: 20px;
     margin-bottom: 20px;
 }
+
+/* Difference in the details section */
+.about-difference-in-details-section {
+    background-color: #e2effa;
+    padding: 80px 120px;
+}
+
+.about-details-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-details-left {
+    width: 45%;
+}
+
+.about-details-left img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+}
+
+.about-details-right {
+    width: 55%;
+}
+
+.about-details-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #0d263e;
+    margin-bottom: 32px;
+}
+
+.about-details-item {
+    margin-bottom: 24px;
+}
+
+.about-details-item:last-child {
+    margin-bottom: 0;
+}
+
+.about-details-item h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0d263e;
+    margin-bottom: 8px;
+}
+
+.about-details-item p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #475867;
+}
