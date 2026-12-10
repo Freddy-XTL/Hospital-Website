@@ -366,6 +366,32 @@ html {
     color: #475867;
 }
 
+/* Services Page */
+
+.services-hero {
+    background-color: #bae6fd;
+    padding: 60px 60px 100px 120px;
+}
+
+.services-hero-page-label {
+    font-size: 15px;
+    font-weight: 550;
+    margin-bottom: 60px;
+    word-spacing: 8px;
+}
+
+.services-hero-title {
+    font-size: 60px;
+    font-weight: bolder;
+    line-height: 1.4;
+}
+
+.services-hero-description {
+    padding-top: 30px;
+    font-size: 18px;
+    margin-right: 350px;
+    line-height: 1.5;
+}
 
 /* =========================================
    8. TABLET RESPONSIVENESS
