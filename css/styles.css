@@ -393,18 +393,175 @@ html {
     line-height: 1.5;
 }
 
+
+/* =========================================
+   SERVICES CARDS SECTION
+========================================= */
+
 .services-care-section {
     background-color: #ffffff;
-    padding: 60px 120px 100px;
+    padding: 60px 20px 80px;
 }
 
+/* Section heading */
 .services-care-heading {
     font-size: 30px;
     line-height: 1.2;
     color: #102436;
-    margin-bottom: 24px;
+    margin-bottom: 15px;
     font-weight: bold;
 }
+
+/* Section description */
+.services-care-description {
+    font-size: 16px;
+    color: #475867;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* Cards grid */
+.services-cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Individual card */
+.services-card {
+    border: 1px solid #dceaf5;
+    border-radius: 8px;
+    padding: 27px;
+    min-height: 290px;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 4px 12px rgba(13, 38, 62, 0.04);
+
+    transition: 0.3s ease;
+}
+
+/* Card hover effect */
+.services-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(13, 38, 62, 0.08);
+    border-color: #bae6fd;
+}
+
+/* Icon background */
+.services-card-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #dceeff;
+    border-radius: 9px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    color: #0d263e;
+
+    margin-bottom: 20px;
+}
+
+/* Card heading */
+.services-card h3 {
+    font-size: 21px;
+    color: #0d263e;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+/* Card description */
+.services-card p {
+    font-size: 15px;
+    color: #475867;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Learn more link */
+.services-card a {
+    text-decoration: none;
+    color: #0d263e;
+    font-size: 14px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: auto;
+
+    transition: 0.2s ease;
+}
+
+/* Arrow */
+.services-card a span {
+    font-size: 19px;
+}
+
+/* Link hover */
+.services-card a:hover {
+    color: #1d6fa5;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .services-care-section {
+        padding: 50px 35px 70px;
+    }
+
+    .services-cards-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .services-care-section {
+        padding: 40px 20px 60px;
+    }
+
+    .services-care-heading {
+        font-size: 26px;
+    }
+
+    .services-care-description {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .services-cards-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .services-card {
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    .services-card h3 {
+        font-size: 20px;
+    }
+
+}
+
 
 
 
