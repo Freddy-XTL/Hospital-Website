@@ -511,6 +511,168 @@ html {
     color: #1d6fa5;
 }
 
+/* ==========================================
+   FOOTER STYLES
+   ========================================== */
+
+.site-footer {
+    background-color: #0d263e;
+    color: #ffffff;
+    padding: 80px 40px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 60px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Brand Column specific styling */
+.brand-col {
+    flex: 1.5;
+    min-width: 260px;
+}
+
+.footer-logo {
+    margin-bottom: 24px;
+}
+
+.footer-logo a {
+    display: inline-block;
+}
+
+.footer-logo img {
+    height: 120px;
+    width: auto;
+    display: block;
+}
+
+.brand-tagline {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 24px;
+}
+
+/* Social Buttons */
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.social-btn {
+    width: 34px;
+    height: 34px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: #ffffff;
+}
+
+.social-disclaimer {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Column Headers */
+.footer-col h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+/* Links Lists */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 16px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* Contact Column */
+.contact-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 16px;
+}
+
+.contact-col a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.contact-col a:hover {
+    color: #ffffff;
+}
+
+.fictional-note {
+    font-size: 13px;
+    color: #94a3b8 !important;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 30px;
+}
+
+.footer-bottom-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #94a3b8;
+    line-height: 1.5;
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+
 
 /* =========================================
    TABLET RESPONSIVENESS
