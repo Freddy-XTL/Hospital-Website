@@ -393,6 +393,21 @@ html {
     line-height: 1.5;
 }
 
+.services-care-section {
+    background-color: #ffffff;
+    padding: 60px 120px 100px;
+}
+
+.services-care-heading {
+    font-size: 30px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
+    font-weight: bold;
+}
+
+
+
 /* =========================================
    8. TABLET RESPONSIVENESS
    Screens up to 1024px
