@@ -1,9 +1,11 @@
 <!DOCTYPE html>
+<!-- Semantic document landmarks and navigation patterns: W3Schools HTML5 semantic elements (https://www.w3schools.com/html/html5_semantic_elements.asp) and nav tag (https://www.w3schools.com/tags/tag_nav.asp). MediCore content and links are project-specific. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hospital Website | Contact</title>
+    <meta name="description" content="Contact MediCore Hospital using fictional details for this educational demonstration.">
+    <title>Contact Us | MediCore Hospital</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -16,13 +18,178 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
-                <li><a href="departments.html">Departments</a></li>
                 <li><a href="doctors.html">Doctors</a></li>
                 <li><a href="contact.html" class="active" aria-current="page">Contact Us</a></li>
             </ul>
         </nav>
     </header>
-    
+
+    <main>
+        <section class="contact-hero" aria-labelledby="contact-title">
+            <div class="contact-container">
+                <nav class="contact-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Contact Us</span>
+                </nav>
+                <h1 id="contact-title">A conversation is<br class="desktop-break"> a good place to start.</h1>
+                <p>Have a question about our care or planning a visit? We’re here to make the next step feel simple.</p>
+            </div>
+        </section>
+
+        <section class="contact-main contact-container" aria-label="Contact details and message form">
+            <div class="contact-info">
+                <h2>We’re here to help.</h2>
+                <p class="contact-disclaimer">The address, opening hours and map are fictional and provided for this educational project.</p>
+
+                <section class="contact-detail" aria-labelledby="visit-heading">
+                    <h3 id="visit-heading">Visit us</h3>
+                    <address class="address-with-pin">
+                        <svg class="address-pin" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                            <circle cx="12" cy="10" r="2.5"></circle>
+                        </svg>
+                        <span>24 Care Lane, Ubuntu Park<br>
+                            Imbali Bay, South Africa<br>
+                            <span class="address-note">Fictional address — not a real location.</span>
+                        </span>
+                    </address>
+                </section>
+
+                <section class="contact-detail" aria-labelledby="call-heading">
+                    <h3 id="call-heading">Call us</h3>
+                    <p><a href="tel:+27735647268">073 564 7268</a></p>
+                </section>
+
+                <section class="contact-detail" aria-labelledby="email-heading">
+                    <h3 id="email-heading">Email us</h3>
+                    <p><a href="mailto:info@medicore.com">info@medicore.com</a></p>
+                </section>
+
+                <section class="contact-detail" aria-labelledby="hours-heading">
+                    <h3 id="hours-heading">Opening hours</h3>
+                    <p>Monday–Friday: 08:00–18:00<br>
+                        Saturday: 08:00–13:00<br>
+                        Sunday &amp; public holidays: closed<br>
+                        Fictional emergency unit: 24 hours</p>
+                </section>
+            </div>
+
+            <div class="contact-form-card">
+                <h2>Send us a message</h2>
+                <p class="form-intro">Fields marked * are required. Please do not share medical or sensitive personal information.</p>
+                <!-- Native input types and required-field validation follow W3Schools form guidance: https://www.w3schools.com/html/html_forms.asp and https://www.w3schools.com/html/html_form_attributes.asp. Submission behavior is a custom local demonstration only. -->
+                <form id="contact-form">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="full-name">Full Name *</label>
+                            <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email-address">Email Address *</label>
+                            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="e.g. name@example.com" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone-number">Phone Number</label>
+                            <input id="phone-number" name="phone" type="tel" autocomplete="tel" placeholder="073 564 7268">
+                        </div>
+                        <div class="form-field">
+                            <label for="subject">Subject *</label>
+                            <input id="subject" name="subject" type="text" placeholder="What can we help with?" required>
+                        </div>
+                        <div class="form-field form-field-wide">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" maxlength="1500" placeholder="Write your message here..." required></textarea>
+                        </div>
+                    </div>
+                    <p class="form-demo-note">This form is a demonstration. No message will be sent.</p>
+                    <button class="contact-submit" type="submit">Send Message</button>
+                    <!-- Live status announcement pattern reference: MDN ARIA live regions, https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions -->
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="map-section" aria-labelledby="map-title">
+            <div class="map-container">
+                <h2 id="map-title">Find your way to care.</h2>
+                <p class="map-intro">Illustrative map only. This does not show a real hospital, address or actual location.</p>
+                <div class="map-placeholder" role="img" aria-label="Illustrative, not-to-scale map showing a pin for the fictional MediCore Hospital location in Ubuntu Park">
+                    <!-- Custom fictional map drawing; inline SVG syntax reference: W3Schools SVG tutorial, https://www.w3schools.com/graphics/svg_intro.asp -->
+                    <svg class="map-art" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <rect width="1200" height="360" fill="#e8f1e9"></rect>
+                        <path d="M0 0h320l85 92-58 76 74 75-58 117H0zM930 0h270v360H840l53-104-42-86 78-64z" fill="#d4ead9"></path>
+                        <path class="map-road-edge" d="M-40 270C170 202 326 296 520 230s374-128 740-37M250-30c67 96 138 183 206 422M760-35c-44 91-25 168 41 236s87 127 119 196M-30 70c256 62 475 30 688 86s365 129 590 114"></path>
+                        <path class="map-road" d="M-40 270C170 202 326 296 520 230s374-128 740-37M250-30c67 96 138 183 206 422M760-35c-44 91-25 168 41 236s87 127 119 196M-30 70c256 62 475 30 688 86s365 129 590 114"></path>
+                        <text x="88" y="46">UBUNTU PARK</text>
+                        <text x="810" y="328">IMBALI BAY</text>
+                    </svg>
+                    <span class="map-street-label">CARE LANE</span>
+                    <div class="map-marker" aria-hidden="true">
+                        <svg class="map-pin" viewBox="0 0 24 24">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                            <circle cx="12" cy="10" r="2.5"></circle>
+                        </svg>
+                        <span class="map-marker-label">MediCore Hospital</span>
+                    </div>
+                </div>
+                <p class="emergency-note">If you need urgent medical help, contact your local emergency services. This website cannot provide care.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a class="footer-brand" href="index.html" aria-label="MediCore Hospital home">
+                    <img src="images/medicore-logo.png" alt="MediCore Hospital">
+                </a>
+                <p>Thoughtful care. Familiar faces.<br>Here for every stage of your health.</p>
+                <div class="social-placeholders" aria-label="Social links are placeholders">
+                    <span aria-hidden="true">f</span>
+                    <span aria-hidden="true">in</span>
+                    <span aria-hidden="true">◎</span>
+                </div>
+                <small class="social-note">Social links are placeholders.</small>
+            </div>
+
+            <div class="footer-column">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#contact-form">Book Appointment</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h2>Our Services</h2>
+                <ul>
+                    <li>General Consultation</li>
+                    <li>Emergency Care</li>
+                    <li>Paediatrics</li>
+                    <li>Maternity Care</li>
+                    <li>Dental Care</li>
+                    <li><a href="services.html">View all services</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h2>Contact Information</h2>
+                <p><a href="tel:+27735647268">073 564 7268</a></p>
+                <p><a href="mailto:info@medicore.com">info@medicore.com</a></p>
+                <p>24 Care Lane, Ubuntu Park<br>Imbali Bay, South Africa</p>
+                <p>Fictional location · demonstration only</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 MediCore Hospital. An educational demonstration. All people, places and services are fictional.</p>
+        </div>
+    </footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>
