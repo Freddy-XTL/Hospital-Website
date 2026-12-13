@@ -55,7 +55,7 @@ html {
     height: 48px;
     width: auto;
     display: block;
-    transform: scale(1.7);
+    transform: scale(2.7);
     transform-origin: left center;
 }
 
@@ -569,13 +569,8 @@ html {
 .footer-logo {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-
-    background-color: #ffffff;
-    padding: 12px 18px;
-
-    border-radius: 10px;
-    margin-bottom: 24px;
+    color: #ffffff;
+    text-decoration: none;
 }
 
 /* Footer logo link */
@@ -586,11 +581,11 @@ html {
 
 /* Footer logo image */
 .footer-logo img {
-    height: 75px;
-    max-width: 220px;
-    width: auto;
-    object-fit: contain;
     display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    filter: brightness(0) invert(1);
 }
 
 /* Brand description */
