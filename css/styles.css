@@ -99,6 +99,10 @@ body {
     color: #ffffff;
 }
 
+.menu-toggle {
+    display: none;
+}
+
 a:focus-visible {
     outline: 3px solid #3c83b7;
     outline-offset: 4px;
@@ -214,6 +218,195 @@ a:focus-visible {
     margin-top: 42px;
     color: #536578;
     font-size: 12px;
+}
+
+.welcome {
+    padding: 72px 0;
+    background: #ffffff;
+}
+
+.welcome-inner {
+    width: min(1240px, calc(100% - 64px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.welcome-visual {
+    margin: 0;
+}
+
+.welcome-visual img {
+    width: 100%;
+    aspect-ratio: 1.25;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.welcome-copy h2,
+.care-heading h2,
+.principles-container h2,
+.testimonials-container h2 {
+    color: #122d47;
+    letter-spacing: -1.2px;
+}
+
+.welcome-copy h2 {
+    margin-bottom: 28px;
+    font-size: clamp(38px, 3.5vw, 50px);
+    line-height: 1.16;
+}
+
+.welcome-copy .eyebrow {
+    margin-bottom: 28px;
+}
+
+.welcome-copy > p:not(.eyebrow) {
+    max-width: 610px;
+    margin-top: 18px;
+    color: #4a5d71;
+    font-size: 18px;
+    line-height: 1.55;
+}
+
+.welcome-copy .button {
+    margin-top: 28px;
+}
+
+.care-services {
+    padding: 64px 0 72px;
+    background: #ffffff;
+}
+
+.care-container {
+    width: min(1240px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+.care-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.care-heading .eyebrow {
+    margin-bottom: 18px;
+}
+
+.care-heading h2 {
+    font-size: clamp(38px, 4vw, 48px);
+    line-height: 1.1;
+}
+
+.care-heading .button {
+    flex: 0 0 auto;
+}
+
+.care-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 32px;
+}
+
+.care-card {
+    min-height: 310px;
+    display: flex;
+    flex-direction: column;
+    padding: 34px 36px;
+    border: 1px solid #d7e5f1;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.care-icon {
+    width: 66px;
+    height: 66px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #edf3f8;
+    border-radius: 8px;
+    background: #f1f6fb;
+}
+
+.care-icon svg {
+    width: 34px;
+    height: 34px;
+    fill: none;
+    stroke: #122d47;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.care-card h3 {
+    margin-top: 38px;
+    color: #122d47;
+    font-size: 24px;
+}
+
+.care-card p {
+    margin-top: 18px;
+    color: #52677b;
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+.care-card a {
+    margin-top: auto;
+    padding-top: 24px;
+    color: #122d47;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.care-card a span {
+    margin-left: 8px;
+}
+
+.care-principles {
+    padding: 64px 0 70px;
+    background: #dceeff;
+}
+
+.principles-container {
+    width: min(1240px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+.principles-container h2 {
+    font-size: clamp(38px, 4vw, 46px);
+    line-height: 1.12;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 54px;
+    margin-top: 54px;
+}
+
+.principles-grid article span {
+    color: #122d47;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.principles-grid article h3 {
+    margin-top: 24px;
+    color: #122d47;
+    font-size: 24px;
+}
+
+.principles-grid article p {
+    margin-top: 18px;
+    color: #52677b;
+    font-size: 17px;
+    line-height: 1.55;
 }
 
 .quote-container,
@@ -342,6 +535,80 @@ a:focus-visible {
     font-size: 15px;
 }
 
+.statistics-note {
+    grid-column: 1 / -1;
+    padding: 14px 0 24px;
+    border-top: 1px solid rgb(216 230 244 / 18%);
+    color: #bcd0e1;
+    font-size: 13px;
+}
+
+.testimonials {
+    padding: 74px 0 76px;
+    background: #ffffff;
+}
+
+.testimonials-container {
+    width: min(1240px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+.testimonials-container h2 {
+    font-size: clamp(38px, 4vw, 46px);
+    line-height: 1.12;
+}
+
+.testimonials-note {
+    margin-top: 24px;
+    color: #52677b;
+    font-size: 16px;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 34px;
+}
+
+.testimonial-card {
+    min-height: 310px;
+    display: flex;
+    flex-direction: column;
+    padding: 34px 36px;
+    border: 1px solid #edf1f5;
+    border-radius: 8px;
+    background: #f1f5f9;
+}
+
+.quote-mark {
+    height: 34px;
+    color: #122d47;
+    font-family: Georgia, serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 0.8;
+}
+
+.testimonial-card blockquote {
+    margin: 28px 0 auto;
+    color: #18334c;
+    font-size: 19px;
+    line-height: 1.55;
+}
+
+.testimonial-card strong {
+    margin-top: 28px;
+    color: #122d47;
+    font-size: 16px;
+}
+
+.testimonial-card small {
+    margin-top: 12px;
+    color: #64778a;
+    font-size: 13px;
+}
+
 .doctors-container {
     width: min(1320px, calc(100% - 64px));
     margin: 0 auto;
@@ -433,6 +700,10 @@ a:focus-visible {
     display: block;
     background: #dceeff;
     object-fit: cover;
+}
+
+.naledi-portrait {
+    object-position: 50% 22%;
 }
 
 .doctor-card-content {
@@ -742,6 +1013,19 @@ a:focus-visible {
     font-weight: 600;
 }
 
+.field-error {
+    min-height: 18px;
+    display: block;
+    margin-top: 6px;
+    color: #b42318;
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.form-field input[aria-invalid="true"] {
+    border-color: #b42318;
+}
+
 .map-section {
     padding: 68px 0 72px;
     background: #f3f6fa;
@@ -954,13 +1238,84 @@ a:focus-visible {
     .navbar {
         width: min(100% - 48px, 800px);
         padding: 18px 0;
-        flex-wrap: wrap;
+        position: relative;
+        flex-wrap: nowrap;
         gap: 18px;
     }
 
+    .menu-toggle {
+        width: 48px;
+        height: 48px;
+        margin-left: auto;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        border: 1px solid #18334c;
+        border-radius: 6px;
+        background: #ffffff;
+        color: #18334c;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        width: 22px;
+        height: 2px;
+        display: block;
+        border-radius: 2px;
+        background: currentColor;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
     .nav-links {
-        flex-wrap: wrap;
-        gap: 18px 22px;
+        position: absolute;
+        top: calc(100% - 4px);
+        left: 0;
+        right: 0;
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        padding: 10px;
+        border: 1px solid #d7e5f1;
+        border-radius: 8px;
+        background: #ffffff;
+        box-shadow: 0 16px 36px rgb(18 45 71 / 16%);
+    }
+
+    .nav-links.is-open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        min-height: 48px;
+        display: flex;
+        align-items: center;
+        padding: 0 14px;
+        border-radius: 5px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+        background: #edf5fb;
+        text-decoration: none;
     }
 
     .nav-links a.btn-book {
@@ -983,13 +1338,40 @@ a:focus-visible {
     }
 
     .quote-container,
-    .statistics-container {
+    .statistics-container,
+    .welcome-inner,
+    .care-container,
+    .principles-container,
+    .testimonials-container {
         width: min(100% - 48px, 800px);
     }
 
     .quote-container {
         grid-template-columns: 0.8fr 1.2fr;
         gap: 38px;
+    }
+
+    .welcome-inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 34px;
+    }
+
+    .welcome-copy h2 {
+        font-size: 38px;
+    }
+
+    .care-grid,
+    .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .care-card:last-child,
+    .testimonial-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .principles-grid {
+        gap: 28px;
     }
 
     .statistics-container {
@@ -1012,12 +1394,8 @@ a:focus-visible {
     }
 
     .navbar {
-        justify-content: center;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 14px 18px;
+        min-height: 82px;
+        justify-content: space-between;
     }
 
     .nav-links a {
@@ -1056,8 +1434,62 @@ a:focus-visible {
     }
 
     .quote-container,
-    .statistics-container {
+    .statistics-container,
+    .welcome-inner,
+    .care-container,
+    .principles-container,
+    .testimonials-container {
         width: calc(100% - 40px);
+    }
+
+    .welcome {
+        padding: 58px 0;
+    }
+
+    .welcome-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .welcome-copy h2 {
+        font-size: 36px;
+    }
+
+    .welcome-copy > p:not(.eyebrow) {
+        font-size: 17px;
+    }
+
+    .care-services,
+    .care-principles,
+    .testimonials {
+        padding: 58px 0;
+    }
+
+    .care-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .care-grid,
+    .principles-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .care-card:last-child,
+    .testimonial-card:last-child {
+        grid-column: auto;
+    }
+
+    .care-card,
+    .testimonial-card {
+        min-height: 280px;
+        padding: 30px 26px;
+    }
+
+    .principles-grid {
+        gap: 36px;
+        margin-top: 42px;
     }
 
     .client-quote {
@@ -1083,6 +1515,17 @@ a:focus-visible {
 }
 
 @media (max-width: 420px) {
+    .brand img,
+    .logo img,
+    .footer-brand img {
+        width: 180px;
+    }
+
+    .menu-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
     .brand {
         margin-right: auto;
     }

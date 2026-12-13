@@ -14,7 +14,12 @@
             <a class="brand" href="index.html" aria-label="MediCore Hospital home">
                 <img src="images/medicore-logo.png" alt="MediCore Hospital">
             </a>
-            <ul class="nav-links">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="main-menu">
                 <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
@@ -48,45 +53,127 @@
             </div>
         </section>
 
-        <section class="client-quote" aria-labelledby="quote-title">
-            <div class="quote-container">
-                <div class="quote-heading">
-                    <p class="eyebrow">Patient stories</p>
-                    <h2 id="quote-title">Care that feels personal</h2>
-                    <p>Every patient deserves to feel informed, respected and supported at every step.</p>
-                </div>
-                <figure class="quote-card">
-                    <blockquote>
-                        <p>“From the first consultation, the MediCore team listened carefully and explained every step. I felt reassured, understood and never alone.”</p>
-                    </blockquote>
-                    <figcaption>
-                        <span class="quote-avatar" aria-hidden="true">TM</span>
-                        <span>
-                            <strong>Thandi M.</strong>
-                            <small>Fictional patient · MediCore community</small>
-                        </span>
-                    </figcaption>
+        <section class="welcome" aria-labelledby="welcome-title">
+            <div class="welcome-inner">
+                <figure class="welcome-visual">
+                    <img src="images/medicore-welcome.png" alt="The bright, welcoming MediCore community hospital reception" loading="lazy">
                 </figure>
+                <div class="welcome-copy">
+                    <p class="eyebrow">Welcome to MediCore</p>
+                    <h2 id="welcome-title">Expertise you can trust.<br>People who truly care.</h2>
+                    <p>We believe healthcare should feel reassuring, not overwhelming. Our fictional community hospital brings everyday care and specialist support together in one welcoming place.</p>
+                    <p>From your first hello to your follow-up, we're here to help you feel informed, comfortable and cared for.</p>
+                    <a class="button button-secondary" href="about.html">Get to Know Us</a>
+                </div>
             </div>
         </section>
 
-        <section class="statistics" aria-label="MediCore Hospital statistics">
+        <section class="care-services" aria-labelledby="care-title">
+            <div class="care-container">
+                <div class="care-heading">
+                    <div>
+                        <p class="eyebrow">Care for everyday life</p>
+                        <h2 id="care-title">How can we help you feel better?</h2>
+                    </div>
+                    <a class="button button-secondary" href="services.html">View All Services</a>
+                </div>
+                <div class="care-grid">
+                    <article class="care-card">
+                        <div class="care-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M6 3v5a3 3 0 0 0 6 0V3M9 11v3a4 4 0 0 0 8 0v-2M17 9v3M4 3h4M15 12h4"/></svg>
+                        </div>
+                        <h3>General Consultation</h3>
+                        <p>A listening ear and a clear next step, from everyday check-ups to ongoing health concerns.</p>
+                        <a href="services.html">Learn More <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="care-card">
+                        <div class="care-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8h.01M15 8h.01M8.5 14.5c1.8 2 5.2 2 7 0"/></svg>
+                        </div>
+                        <h3>Paediatrics</h3>
+                        <p>Gentle, family-centred care to help little ones grow, thrive and feel at ease.</p>
+                        <a href="services.html">Learn More <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="care-card">
+                        <div class="care-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+                        </div>
+                        <h3>Maternity Care</h3>
+                        <p>Thoughtful support for you and your baby, from your first questions to the early days together.</p>
+                        <a href="services.html">Learn More <span aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="care-principles" aria-labelledby="principles-title">
+            <div class="principles-container">
+                <h2 id="principles-title">A little more comfort. A lot more care.</h2>
+                <div class="principles-grid">
+                    <article>
+                        <span>01</span>
+                        <h3>We listen first</h3>
+                        <p>Your concerns matter. We take time to understand you and explain your options clearly.</p>
+                    </article>
+                    <article>
+                        <span>02</span>
+                        <h3>Care that connects</h3>
+                        <p>A thoughtful team and a range of services, working together around your needs.</p>
+                    </article>
+                    <article>
+                        <span>03</span>
+                        <h3>Support at every step</h3>
+                        <p>A friendly welcome, clear next steps and a team that helps you feel at home.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="statistics" aria-label="Illustrative MediCore Hospital statistics">
             <div class="statistics-container">
                 <div class="stat-item">
-                    <strong>25+</strong>
-                    <span>Years of care</span>
+                    <strong>15+</strong>
+                    <span>Years of caring</span>
                 </div>
                 <div class="stat-item">
-                    <strong>30k+</strong>
-                    <span>Patients supported</span>
+                    <strong>30+</strong>
+                    <span>Caring professionals</span>
                 </div>
                 <div class="stat-item">
-                    <strong>98%</strong>
-                    <span>Patient satisfaction</span>
+                    <strong>8</strong>
+                    <span>Medical services</span>
                 </div>
                 <div class="stat-item">
-                    <strong>24/7</strong>
-                    <span>Emergency support</span>
+                    <strong>5,000+</strong>
+                    <span>Patient visits each year</span>
+                </div>
+                <p class="statistics-note">Illustrative statistics only. These figures do not describe a real healthcare institution.</p>
+            </div>
+        </section>
+
+        <section class="testimonials" aria-labelledby="stories-title">
+            <div class="testimonials-container">
+                <h2 id="stories-title">Kind words. Meaningful moments.</h2>
+                <p class="testimonials-note">The following stories and patient names are fictional examples.</p>
+                <div class="testimonial-grid">
+                    <article class="testimonial-card">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <blockquote>I arrived feeling anxious, but the team made time to listen. I left understanding what would happen next.</blockquote>
+                        <strong>Lerato M.</strong>
+                        <small>General consultation · fictional patient</small>
+                    </article>
+                    <article class="testimonial-card">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <blockquote>Everyone was so patient with my little one. It was the small kindnesses that made all the difference.</blockquote>
+                        <strong>Daniel P.</strong>
+                        <small>Paediatric care · fictional patient</small>
+                    </article>
+                    <article class="testimonial-card">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <blockquote>A warm welcome and clear explanations from start to finish. I felt treated like a person, not a number.</blockquote>
+                        <strong>Priya N.</strong>
+                        <small>Family healthcare · fictional patient</small>
+                    </article>
                 </div>
             </div>
         </section>
@@ -133,8 +220,8 @@
 
             <div class="footer-column footer-contact">
                 <h2>Contact Information</h2>
-                <p><a href="tel:+27735647268">073 564 7268</a></p>
-                <p><a href="mailto:info@medicore.com">info@medicore.com</a></p>
+                <p><a href="tel:+270000000000">000 000 0000</a></p>
+                <p><a href="mailto:hello@medicore.example">hello@medicore.example</a></p>
                 <p>24 Care Lane, Ubuntu Park<br>Imbali Bay, South Africa</p>
                 <p>Fictional location · demonstration only</p>
             </div>
@@ -143,5 +230,6 @@
             <p>© 2026 MediCore Hospital. An educational demonstration. All people, places and services are fictional.</p>
         </div>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>

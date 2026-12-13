@@ -14,7 +14,12 @@
             <a class="brand" href="index.html" aria-label="MediCore Hospital home">
                 <img src="images/medicore-logo.png" alt="MediCore Hospital">
             </a>
-            <ul class="nav-links">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="main-menu">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
@@ -58,12 +63,12 @@
 
                 <section class="contact-detail" aria-labelledby="call-heading">
                     <h3 id="call-heading">Call us</h3>
-                    <p><a href="tel:+27735647268">073 564 7268</a></p>
+                    <p><a href="tel:+270000000000">000 000 0000</a></p>
                 </section>
 
                 <section class="contact-detail" aria-labelledby="email-heading">
                     <h3 id="email-heading">Email us</h3>
-                    <p><a href="mailto:info@medicore.com">info@medicore.com</a></p>
+                    <p><a href="mailto:hello@medicore.example">hello@medicore.example</a></p>
                 </section>
 
                 <section class="contact-detail" aria-labelledby="hours-heading">
@@ -87,11 +92,13 @@
                         </div>
                         <div class="form-field">
                             <label for="email-address">Email Address *</label>
-                            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="e.g. name@example.com" required>
+                            <input id="email-address" name="email" type="email" autocomplete="email" placeholder="e.g. name@example.com" maxlength="254" aria-describedby="email-error" required>
+                            <small class="field-error" id="email-error"></small>
                         </div>
                         <div class="form-field">
                             <label for="phone-number">Phone Number</label>
-                            <input id="phone-number" name="phone" type="tel" autocomplete="tel" placeholder="073 564 7268">
+                            <input id="phone-number" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="000 000 0000" maxlength="20" aria-describedby="phone-error">
+                            <small class="field-error" id="phone-error"></small>
                         </div>
                         <div class="form-field">
                             <label for="subject">Subject *</label>
@@ -179,8 +186,8 @@
 
             <div class="footer-column footer-contact">
                 <h2>Contact Information</h2>
-                <p><a href="tel:+27735647268">073 564 7268</a></p>
-                <p><a href="mailto:info@medicore.com">info@medicore.com</a></p>
+                <p><a href="tel:+270000000000">000 000 0000</a></p>
+                <p><a href="mailto:hello@medicore.example">hello@medicore.example</a></p>
                 <p>24 Care Lane, Ubuntu Park<br>Imbali Bay, South Africa</p>
                 <p>Fictional location · demonstration only</p>
             </div>
