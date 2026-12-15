@@ -1,28 +1,166 @@
 <!DOCTYPE html>
+<!-- Semantic document landmarks and navigation patterns: W3Schools HTML5 semantic elements (https://www.w3schools.com/html/html5_semantic_elements.asp) and nav tag (https://www.w3schools.com/tags/tag_nav.asp). MediCore content and links are project-specific. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hospital Website | Doctors</title>
+    <meta name="description" content="Meet the fictional MediCore Hospital care team and learn how to request an appointment.">
+    <title>Our Doctors | MediCore Hospital</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <nav class="navbar">
-    <div class="logo">
-        <a href="index.html">
-            <img src="logo.png" alt="Hospital Logo">
-        </a>
-    </div>
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="doctors.html" class="active">Doctors</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="appointments.html" class="btn-book">Book Appointment</a></li>
-    </ul>
-</nav>
-    
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="MediCore Hospital home">
+                <img src="images/medicore-logo.png" alt="MediCore Hospital">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html" class="active" aria-current="page">Doctors</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="doctors-hero" aria-labelledby="doctors-title">
+            <div class="doctors-container">
+                <nav class="doctors-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Doctors</span>
+                </nav>
+                <h1 id="doctors-title">Skilled hands.<br>Caring hearts.</h1>
+                <p>Meet the people who put you first. Our fictional team brings knowledge, kindness and a listening ear to every consultation.</p>
+            </div>
+        </section>
+
+        <section class="doctor-team" aria-labelledby="team-title">
+            <div class="doctors-container">
+                <h2 id="team-title">Good care starts with a good connection.</h2>
+                <p class="doctor-disclaimer">All names and biographies are invented. Stock photos are illustrative and do not depict the named doctors.</p>
+
+                <div class="doctor-grid">
+                    <article class="doctor-card">
+                        <!-- Stock photo by Ato Aikins via Unsplash: https://unsplash.com/photos/a-woman-wearing-a-white-coat-and-a-stethoscope-TPT4pevJEmQ | Unsplash License: https://unsplash.com/license -->
+                        <img class="doctor-portrait naledi-portrait" src="https://images.unsplash.com/photo-1678695972687-033fa0bdbac9?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Stock photo representing fictional doctor Naledi Khumalo" loading="lazy" decoding="async">
+                        <div class="doctor-card-content">
+                            <h3>Dr Naledi Khumalo</h3>
+                            <p class="doctor-specialty">Family Medicine</p>
+                            <p class="doctor-bio">Naledi takes a whole-person approach to everyday health. She enjoys helping families build small, lasting habits for a healthier life.</p>
+                            <a class="button button-secondary doctor-book-link" href="contact.html#contact-form">Book Appointment</a>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <!-- Stock photo by Vitaly Gariev via Unsplash: https://unsplash.com/photos/a-smiling-doctor-with-glasses-and-stethoscope-stands-arms-crossed-XqMo4OlBnh0 | Unsplash License: https://unsplash.com/license -->
+                        <img class="doctor-portrait" src="https://images.unsplash.com/photo-1758691463582-11aea602cd4a?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Stock photo representing fictional doctor Ethan Jacobs" loading="lazy" decoding="async">
+                        <div class="doctor-card-content">
+                            <h3>Dr Ethan Jacobs</h3>
+                            <p class="doctor-specialty">Paediatrics</p>
+                            <p class="doctor-bio">Ethan helps children feel comfortable and parents feel heard. His gentle approach makes room for questions, big and small.</p>
+                            <a class="button button-secondary doctor-book-link" href="contact.html#contact-form">Book Appointment</a>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <!-- Stock photo by Fotos via Unsplash: https://unsplash.com/photos/a-woman-in-a-white-coat-H9lg5Noj660 | Unsplash License: https://unsplash.com/license -->
+                        <img class="doctor-portrait" src="https://images.unsplash.com/photo-1659353888906-adb3e0041693?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Stock photo representing fictional doctor Aisha Naidoo" loading="lazy" decoding="async">
+                        <div class="doctor-card-content">
+                            <h3>Dr Aisha Naidoo</h3>
+                            <p class="doctor-specialty">Obstetrics &amp; Maternity</p>
+                            <p class="doctor-bio">Aisha offers calm, supportive guidance through pregnancy and early parenthood, with time to talk through each new chapter.</p>
+                            <a class="button button-secondary doctor-book-link" href="contact.html#contact-form">Book Appointment</a>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <!-- Stock photo by Nappy via Unsplash: https://unsplash.com/photos/a-man-wearing-a-blue-shirt-and-glasses-WuYuMUnNRTI | Unsplash License: https://unsplash.com/license -->
+                        <img class="doctor-portrait" src="https://images.unsplash.com/photo-1666887360742-974c8fce8e6b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Stock photo representing fictional doctor Sipho Dlamini" loading="lazy" decoding="async">
+                        <div class="doctor-card-content">
+                            <h3>Dr Sipho Dlamini</h3>
+                            <p class="doctor-specialty">General Dentistry</p>
+                            <p class="doctor-bio">Sipho believes a reassuring conversation is the first step to a comfortable dental visit. He focuses on prevention and everyday confidence.</p>
+                            <a class="button button-secondary doctor-book-link" href="contact.html#contact-form">Book Appointment</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="doctor-guidance" aria-labelledby="doctor-guidance-title">
+            <div class="doctors-container">
+                <h2 id="doctor-guidance-title">Not sure who to see? That’s okay.</h2>
+                <p>Start with a general consultation or select “No preference” on the appointment form. In a real care setting, the team would help match you with the right professional.</p>
+            </div>
+        </section>
+
+        <section class="doctors-cta" aria-labelledby="doctors-cta-title">
+            <div class="doctors-container doctors-cta-inner">
+                <div>
+                    <h2 id="doctors-cta-title">Let’s take the next step, together.</h2>
+                    <p>Tell us what you need. We’ll help you find the right care.</p>
+                </div>
+                <a class="button button-primary" href="contact.html#contact-form">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a class="footer-brand" href="index.html" aria-label="MediCore Hospital home">
+                    <img src="images/medicore-logo.png" alt="MediCore Hospital">
+                </a>
+                <p>Thoughtful care. Familiar faces.<br>Here for every stage of your health.</p>
+                <div class="social-placeholders" aria-label="Social links are placeholders">
+                    <span aria-hidden="true">f</span>
+                    <span aria-hidden="true">in</span>
+                    <span aria-hidden="true">◎</span>
+                </div>
+                <small class="social-note">Social links are placeholders.</small>
+            </div>
+            <div class="footer-column">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#contact-form">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Our Services</h2>
+                <ul>
+                    <li>General Consultation</li>
+                    <li>Emergency Care</li>
+                    <li>Paediatrics</li>
+                    <li>Maternity Care</li>
+                    <li>Dental Care</li>
+                    <li><a href="services.html">View all services</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-contact">
+                <h2>Contact Information</h2>
+                <p><a href="tel:+270000000000">000 000 0000</a></p>
+                <p><a href="mailto:hello@medicore.example">hello@medicore.example</a></p>
+                <p>24 Care Lane, Ubuntu Park<br>Imbali Bay, South Africa</p>
+                <p>Fictional location · demonstration only</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 MediCore Hospital. An educational demonstration. All people, places and services are fictional.</p>
+        </div>
+    </footer>
     <script src="js/script.js"></script>
 </body>
 </html>

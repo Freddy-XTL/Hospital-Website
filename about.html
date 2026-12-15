@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Semantic document landmarks and navigation patterns: W3Schools HTML5 semantic elements (https://www.w3schools.com/html/html5_semantic_elements.asp) and nav tag (https://www.w3schools.com/tags/tag_nav.asp). MediCore content and links are project-specific. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,22 +8,74 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <nav class="navbar">
-    <div class="logo">
-        <a href="index.html">
-            <img src="logo.png" alt="Hospital Logo">
-        </a>
-    </div>
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" class="active">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="doctors.html">Doctors</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="appointments.html" class="btn-book">Book Appointment</a></li>
-    </ul>
-</nav>
-    
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="MediCore Hospital home">
+                <img src="images/medicore-logo.png" alt="MediCore Hospital">
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a class="footer-brand" href="index.html" aria-label="MediCore Hospital home">
+                    <img src="images/medicore-logo.png" alt="MediCore Hospital">
+                </a>
+                <p>Thoughtful care. Familiar faces.<br>Here for every stage of your health.</p>
+                <div class="social-placeholders" aria-label="Social links are placeholders">
+                    <span aria-hidden="true">f</span>
+                    <span aria-hidden="true">in</span>
+                    <span aria-hidden="true">◎</span>
+                </div>
+                <small class="social-note">Social links are placeholders.</small>
+            </div>
+            <div class="footer-column">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#contact-form">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Our Services</h2>
+                <ul>
+                    <li>General Consultation</li>
+                    <li>Emergency Care</li>
+                    <li>Paediatrics</li>
+                    <li>Maternity Care</li>
+                    <li>Dental Care</li>
+                    <li><a href="services.html">View all services</a></li>
+                </ul>
+            </div>
+            <div class="footer-column footer-contact">
+                <h2>Contact Information</h2>
+                <p><a href="tel:+270000000000">000 000 0000</a></p>
+                <p><a href="mailto:hello@medicore.example">hello@medicore.example</a></p>
+                <p>24 Care Lane, Ubuntu Park<br>Imbali Bay, South Africa</p>
+                <p>Fictional location · demonstration only</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 MediCore Hospital. An educational demonstration. All people, places and services are fictional.</p>
+        </div>
+    </footer>
     <script src="js/script.js"></script>
 </body>
 </html>
