@@ -43,6 +43,7 @@ navigationLinks.forEach(function (link) {
     });
 
 });
+
 // Event-listener pattern reference: W3Schools DOM event listeners, https://www.w3schools.com/js/js_htmldom_eventlistener.asp.
 // preventDefault reference: MDN, https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault. The message is local demo behavior; no request is sent.
 const contactForm = document.querySelector("#contact-form");
@@ -113,48 +114,5 @@ if (contactForm) {
 
         event.preventDefault();
         formStatus.textContent = "Thanks for your message. This demonstration form does not send messages.";
-    });
-}
-
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
-
-if (menuToggle && navLinks) {
-    const closeMenu = () => {
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-        navLinks.classList.remove("is-open");
-        document.body.classList.remove("menu-open");
-    };
-
-    menuToggle.addEventListener("click", () => {
-        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-
-        if (isOpen) {
-            closeMenu();
-            return;
-        }
-
-        menuToggle.setAttribute("aria-expanded", "true");
-        menuToggle.setAttribute("aria-label", "Close navigation menu");
-        navLinks.classList.add("is-open");
-        document.body.classList.add("menu-open");
-    });
-
-    navLinks.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", closeMenu);
-    });
-
-    document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") {
-            closeMenu();
-            menuToggle.focus();
-        }
-    });
-
-    window.addEventListener("resize", () => {
-        if (window.innerWidth > 1000) {
-            closeMenu();
-        }
     });
 }
