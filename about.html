@@ -1,81 +1,422 @@
+
 <!DOCTYPE html>
 <!-- Semantic document landmarks and navigation patterns: W3Schools HTML5 semantic elements (https://www.w3schools.com/html/html5_semantic_elements.asp) and nav tag (https://www.w3schools.com/tags/tag_nav.asp). MediCore content and links are project-specific. -->
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Hospital Website | About</title>
-    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="css/styles-about-services.css">
 </head>
+
 <body>
-    <header class="site-header">
-        <nav class="navbar" aria-label="Main navigation">
-            <a class="brand" href="index.html" aria-label="MediCore Hospital home">
-                <img src="images/medicore-logo.png" alt="MediCore Hospital">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/MediCore Hospital Logo.png" alt="Hospital Logo">
             </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links" id="main-menu">
+        </div>
+
+        <!-- Hamburger Menu Button -->
+        <button class="menu-toggle" aria-label="Toggle navigation"
+            aria-expanded="false">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html" class="active">About</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="doctors.html">Doctors</a></li>
+
+            <li><a href="contact.html">Contact Us</a></li>
+
+            <!-- <li>
+                <a href="#" class="btn-book">
+                    Book Appointment
+                </a>
+            </li> -->
+
+        </ul>
+
+    </nav>
+
+
+    <main>
+
+        <!-- About Hero Section -->
+        <section class="about-hero">
+
+            <div class="about-hero-content">
+
+                <div class="about-hero-page-label">
+                    HOME / ABOUT US
+                </div>
+
+                <div class="about-hero-title">
+                    <p>
+                        A place for care.
+                        <br>
+                        A place for you.
+                    </p>
+                </div>
+
+                <div class="about-hero-description">
+                    Behind every appointment is a person, a family, and a story.
+                    That's where our care begins.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Our Story Section -->
+        <section class="about-story-section">
+
+            <div class="about-story-container">
+
+                <div class="about-story-left">
+
+                    <p class="about-story-eyebrow">
+                        Rooted in Community
+                    </p>
+
+                    <h2 class="about-story-heading">
+                        Good healthcare should
+                        <br>
+                        feel personal.
+                    </h2>
+
+                    <p>
+                        Our story starts in the imagined coastal town of Imbali Bay.
+                        In 2011, MediCore was founded on a simple belief:
+                        people deserve good care and the time to feel understood.
+                    </p>
+
+                    <p>
+                        In this fictional story, a small family practice grew into
+                        a welcoming community hospital, bringing everyday services
+                        and a caring medical team closer to home.
+                    </p>
+
+                    <p>
+                        Our purpose remains the same: to help every person feel
+                        safe, respected and supported, whatever brings them
+                        through our doors.
+                    </p>
+
+                </div>
+
+                <div class="about-story-right">
+
+                    <img
+                        src="images/Hospital-reception-area.jpg"
+                        alt="Bright hospital reception area with wooden desk, plants, and seating"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Mission and Vision Section -->
+        <section class="about-guide-section">
+
+            <h2 class="about-guide-heading">
+                Guided by what matters most.
+            </h2>
+
+            <div class="about-guide-container">
+
+                <div class="about-guide-box">
+
+                    <!-- Mission -->
+                    <div class="about-guide-box-1">
+
+                        <p class="about-guide-box-mini-heading">
+                            01 / OUR MISSION
+                        </p>
+
+                        <h3>
+                            Care that makes a difference.
+                        </h3>
+
+                        <p>
+                            To provide thoughtful, accessible healthcare that
+                            puts people first, with clear guidance and compassion
+                            at every step.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Vision -->
+                    <div class="about-guide-box-2">
+
+                        <p class="about-guide-box-mini-heading">
+                            02 / OUR VISION
+                        </p>
+
+                        <h3>
+                            A healthier community, together.
+                        </h3>
+
+                        <p>
+                            To be a trusted place where everyone feels welcome,
+                            families feel supported and better health feels
+                            within reach.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Our Values Section -->
+        <section class="about-values-section">
+
+            <h2 class="about-values-heading">
+                The values you can feel in our care.
+            </h2>
+
+            <div class="about-values-container">
+
+                <div class="about-values-box">
+
+                    <!-- Value 1 -->
+                    <div class="about-values-card">
+
+                        <p class="about-values-box-mini-heading">
+                            01
+                        </p>
+
+                        <h3>Compassion</h3>
+
+                        <p>
+                            To provide thoughtful, accessible healthcare that
+                            puts people first, with clear guidance and compassion
+                            at every step.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Value 2 -->
+                    <div class="about-values-card">
+
+                        <p class="about-values-box-mini-heading">
+                            02
+                        </p>
+
+                        <h3>Respect</h3>
+
+                        <p>
+                            To treat every patient with dignity, understanding
+                            and consideration throughout their healthcare journey.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Value 3 -->
+                    <div class="about-values-card">
+
+                        <p class="about-values-box-mini-heading">
+                            03
+                        </p>
+
+                        <h3>Integrity</h3>
+
+                        <p>
+                            To build trust through honesty, transparency and
+                            responsible healthcare practices.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Value 4 -->
+                    <div class="about-values-card">
+
+                        <p class="about-values-box-mini-heading">
+                            04
+                        </p>
+
+                        <h3>Teamwork</h3>
+
+                        <p>
+                            To work together as a medical team to provide
+                            supportive and effective patient care.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Difference in the Details Section -->
+        <section class="about-difference-in-details-section">
+
+            <div class="about-details-container">
+
+                <!-- Image -->
+                <div class="about-details-left">
+
+                    <img
+                        src="images/doctor helping patient.jpeg"
+                        alt="Doctor holding an older patient's hands and smiling warmly during a consultation"
+                    >
+
+                </div>
+
+
+                <!-- Details -->
+                <div class="about-details-right">
+
+                    <h2 class="about-details-heading">
+                        The difference is in the details.
+                    </h2>
+
+                    <div class="about-details-item">
+
+                        <h3>&#10003; Time to be heard</h3>
+
+                        <p>
+                            We welcome your questions and explain your care
+                            in everyday language.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-details-item">
+
+                        <h3>&#10003; Care in one place</h3>
+
+                        <p>
+                            From a check-up to a scan, our services are designed
+                            to work together.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-details-item">
+
+                        <h3>&#10003; A warm, familiar welcome</h3>
+
+                        <p>
+                            We want every visit to feel a little less daunting
+                            and a little more human.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-container">
+        <!-- Column 1: Brand Logo & Bio -->
+        <div class="footer-col brand-col">
+            <div class="footer-logo">
+                <a href="index.html">
+                    <img src="images/MediCore Hospital Logo.png" alt="MediCore Hospital Logo">
+                </a>
+            </div>
+            <p class="brand-tagline">
+                Thoughtful care. Familiar faces.<br>
+                Here for every stage of your health.
+            </p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook" class="social-btn">f</a>
+                <a href="#" aria-label="LinkedIn" class="social-btn">in</a>
+                <a href="#" aria-label="Website" class="social-btn">&#127760;</a>
+            </div>
+            <p class="social-disclaimer">Social links are placeholders.</p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
+                <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="doctors.html">Doctors</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="#">Book Appointment</a></li>
             </ul>
-        </nav>
-    </header>
+        </div>
 
-    <footer class="site-footer">
-        <div class="footer-container">
-            <div class="footer-brand-column">
-                <a class="footer-brand" href="index.html" aria-label="MediCore Hospital home">
-                    <img src="images/medicore-logo.png" alt="MediCore Hospital">
-                </a>
-                <p>Thoughtful care. Familiar faces.<br>Here for every stage of your health.</p>
-                <div class="social-placeholders" aria-label="Social links are placeholders">
-                    <span aria-hidden="true">f</span>
-                    <span aria-hidden="true">in</span>
-                    <span aria-hidden="true">◎</span>
-                </div>
-                <small class="social-note">Social links are placeholders.</small>
-            </div>
-            <div class="footer-column">
-                <h2>Quick Links</h2>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="doctors.html">Doctors</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
-                    <li><a href="contact.html#contact-form">Book Appointment</a></li>
-                </ul>
-            </div>
-            <div class="footer-column">
-                <h2>Our Services</h2>
-                <ul>
-                    <li>General Consultation</li>
-                    <li>Emergency Care</li>
-                    <li>Paediatrics</li>
-                    <li>Maternity Care</li>
-                    <li>Dental Care</li>
-                    <li><a href="services.html">View all services</a></li>
-                </ul>
-            </div>
-            <div class="footer-column footer-contact">
-                <h2>Contact Information</h2>
-                <p><a href="tel:+270000000000">000 000 0000</a></p>
-                <p><a href="mailto:hello@medicore.example">hello@medicore.example</a></p>
-                <p>24 Care Lane, Ubuntu Park<br>Imbali Bay, South Africa</p>
-                <p>Fictional location · demonstration only</p>
-            </div>
+        <!-- Column 3: Our Services -->
+        <div class="footer-col">
+            <h3>Our Services</h3>
+            <ul class="footer-links">
+                <li><a href="#">General Consultation</a></li>
+                <li><a href="#">Emergency Care</a></li>
+                <li><a href="#">Paediatrics</a></li>
+                <li><a href="#">Maternity Care</a></li>
+                <li><a href="#">Dental Care</a></li>
+                <li><a href="#">View all services</a></li>
+            </ul>
         </div>
-        <div class="footer-bottom">
-            <p>© 2026 MediCore Hospital. An educational demonstration. All people, places and services are fictional.</p>
+
+        <!-- Column 4: Contact Information -->
+        <div class="footer-col contact-col">
+            <h3>Contact Information</h3>
+            <p>000 000 0000</p>
+            <p><a href="mailto:info@example.com">info@example.com</a></p>
+            <p>24 Care Lane, Ubuntu Park</p>
+            <p>Imbali Bay, South Africa</p>
+            <p class="fictional-note">Fictional location &bull; demonstration only</p>
         </div>
-    </footer>
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="footer-bottom">
+        <div class="footer-bottom-content">
+            <p>&copy; 2026 MediCore Hospital. An educational demonstration. All people, places and services are fictional.</p>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- JavaScript -->
     <script src="js/script.js"></script>
+
 </body>
+
 </html>

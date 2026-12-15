@@ -1,0 +1,1319 @@
+
+/* =========================================
+   1. GENERAL STYLING
+========================================= */
+
+/* Reset default spacing */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #0d263e;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background-color: #ffffff;
+    border-bottom: 1.5px groove #bae6fd;
+}
+
+/* Logo container */
+.logo {
+    display: flex;
+    align-items: center;
+    height: 48px;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+}
+
+/* Larger logo without affecting navbar height */
+.logo img {
+    height: 48px;
+    width: auto;
+    display: block;
+    transform: scale(2.7);
+    transform-origin: left center;
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #0d263e;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #1d6fa5;
+    border-bottom-color: #bae6fd;
+}
+
+/* Active page */
+.nav-links a.active {
+    font-weight: 600;
+    border-bottom: 2px solid #0d263e;
+}
+
+/* Book appointment button */
+.nav-links a.btn-book {
+    background-color: #0d263e;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border-bottom: none;
+}
+
+.nav-links a.btn-book:hover {
+    background-color: #163a5c;
+    color: #e0f2fe;
+    border-bottom: none;
+}
+
+/* Hamburger menu button */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* Hamburger menu lines */
+.menu-toggle span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background-color: #0d263e;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+
+/* =========================================
+   3. ABOUT HERO SECTION
+========================================= */
+
+.about-hero {
+    background-color: #bae6fd;
+    padding: 60px 120px 100px;
+}
+
+.about-hero-page-label {
+    font-size: 15px;
+    font-weight: 550;
+    margin-bottom: 60px;
+    word-spacing: 8px;
+}
+
+.about-hero-title {
+    font-size: 60px;
+    font-weight: bolder;
+    line-height: 1.4;
+}
+
+.about-hero-description {
+    padding-top: 30px;
+    font-size: 18px;
+    margin-right: 350px;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   4. OUR STORY SECTION
+========================================= */
+
+.about-story-section {
+    padding: 60px 30px;
+    border-top: 1px solid #e8eef2;
+}
+
+.about-story-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Left side */
+.about-story-left {
+    width: 50%;
+}
+
+.about-story-eyebrow {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #3b4f61;
+    margin-bottom: 16px;
+}
+
+.about-story-heading {
+    font-size: 40px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
+}
+
+.about-story-left p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #475867;
+    margin-bottom: 20px;
+}
+
+/* Right side */
+.about-story-right {
+    width: 50%;
+}
+
+.about-story-right img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+
+/* =========================================
+   5. MISSION AND VISION SECTION
+========================================= */
+
+.about-guide-section {
+    background-color: #dceaf3;
+    padding: 60px 120px 100px;
+}
+
+.about-guide-heading {
+    font-size: 30px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
+}
+
+.about-guide-container {
+    display: flex;
+}
+
+.about-guide-box {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Mission card */
+.about-guide-box-1 {
+    flex: 1;
+    padding: 30px 50px 50px;
+    background-color: #0d263e;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+.about-guide-box-1 h3 {
+    margin-bottom: 20px;
+}
+
+/* Vision card */
+.about-guide-box-2 {
+    flex: 1;
+    padding: 30px 50px 50px;
+    background-color: #0d263e;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+.about-guide-box-2 h3 {
+    margin-bottom: 20px;
+}
+
+/* Small headings */
+.about-guide-box-mini-heading {
+    font-size: 10px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   6. OUR VALUES SECTION
+========================================= */
+
+.about-values-section {
+    background-color: #ffffff;
+    padding: 60px 120px 100px;
+}
+
+.about-values-heading {
+    font-size: 30px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 24px;
+}
+
+.about-values-container {
+    display: flex;
+}
+
+.about-values-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+/* Individual value cards */
+.about-values-card {
+    padding: 30px;
+    background-color: #343e47;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+.about-values-card h3 {
+    margin-bottom: 20px;
+}
+
+.about-values-box-mini-heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   7. DIFFERENCE IN THE DETAILS SECTION
+========================================= */
+
+.about-difference-in-details-section {
+    background-color: #e2effa;
+    padding: 80px 120px;
+}
+
+.about-details-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left image */
+.about-details-left {
+    width: 45%;
+}
+
+.about-details-left img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+}
+
+/* Right content */
+.about-details-right {
+    width: 55%;
+}
+
+.about-details-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #0d263e;
+    margin-bottom: 32px;
+}
+
+.about-details-item {
+    margin-bottom: 24px;
+}
+
+.about-details-item:last-child {
+    margin-bottom: 0;
+}
+
+.about-details-item h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0d263e;
+    margin-bottom: 8px;
+}
+
+.about-details-item p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #475867;
+}
+
+
+/* =========================================
+   8. SERVICES HERO SECTION
+========================================= */
+
+.services-hero {
+    background-color: #bae6fd;
+    padding: 60px 120px 100px;
+}
+
+.services-hero-page-label {
+    font-size: 15px;
+    font-weight: 550;
+    margin-bottom: 60px;
+    word-spacing: 8px;
+}
+
+.services-hero-title {
+    font-size: 60px;
+    font-weight: bolder;
+    line-height: 1.4;
+}
+
+.services-hero-description {
+    padding-top: 30px;
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 750px;
+}
+
+
+/* =========================================
+   9. SERVICES CARDS SECTION
+========================================= */
+
+.services-care-section {
+    background-color: #ffffff;
+    padding: 60px 20px 80px;
+}
+
+/* Section heading */
+.services-care-heading {
+    font-size: 30px;
+    line-height: 1.2;
+    color: #102436;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Section description */
+.services-care-description {
+    font-size: 16px;
+    color: #475867;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* Cards grid */
+.services-cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Individual card */
+.services-card {
+    border: 1px solid #dceaf5;
+    border-radius: 8px;
+    padding: 27px;
+    min-height: 290px;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 4px 12px rgba(13, 38, 62, 0.04);
+
+    transition: 0.3s ease;
+}
+
+/* Card hover effect */
+.services-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(13, 38, 62, 0.08);
+    border-color: #bae6fd;
+}
+
+/* Icon background */
+.services-card-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+
+    background-color: #dceeff;
+    border-radius: 9px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    color: #0d263e;
+
+    margin-bottom: 20px;
+}
+
+/* Card heading */
+.services-card h3 {
+    font-size: 21px;
+    color: #0d263e;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+/* Card description */
+.services-card p {
+    font-size: 15px;
+    color: #475867;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Learn more link */
+.services-card a {
+    text-decoration: none;
+    color: #0d263e;
+    font-size: 14px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: auto;
+
+    transition: 0.2s ease;
+}
+
+/* Arrow */
+.services-card a span {
+    font-size: 19px;
+}
+
+/* Link hover */
+.services-card a:hover {
+    color: #1d6fa5;
+}
+
+
+/* =========================================
+   10. FOOTER STYLING
+========================================= */
+
+.site-footer {
+    background-color: #0d263e;
+    color: #ffffff;
+    padding: 80px 40px 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Footer columns container */
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    padding-bottom: 60px;
+}
+
+/* Individual footer columns */
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Brand column */
+.brand-col {
+    flex: 1.5;
+    min-width: 260px;
+}
+
+/* Footer logo container */
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Footer logo link */
+.footer-logo a {
+    display: flex;
+    align-items: center;
+}
+
+/* Footer logo image */
+.footer-logo img {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+/* Brand description */
+.brand-tagline {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 24px;
+}
+
+/* Social buttons container */
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+/* Individual social buttons */
+.social-btn {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: all 0.2s ease;
+}
+
+/* Social button hover */
+.social-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: #ffffff;
+}
+
+/* Social disclaimer */
+.social-disclaimer {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Footer column headings */
+.footer-col h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+/* Footer links list */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 16px;
+}
+
+/* Footer links */
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+/* Footer link hover */
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* Contact information */
+.contact-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 16px;
+}
+
+/* Email link */
+.contact-col a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.contact-col a:hover {
+    color: #ffffff;
+}
+
+/* Fictional location note */
+.fictional-note {
+    font-size: 13px;
+    color: #94a3b8 !important;
+}
+
+/* Footer bottom bar */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 30px;
+}
+
+.footer-bottom-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #94a3b8;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   11. TABLET RESPONSIVENESS
+   Screens up to 1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+    /* Navigation */
+    .navbar {
+        padding: 18px 25px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-links a.btn-book {
+        padding: 10px 14px;
+    }
+
+    /* About hero */
+    .about-hero {
+        padding: 55px 60px 80px;
+    }
+
+    .about-hero-title {
+        font-size: 55px;
+        line-height: 1.2;
+    }
+
+    .about-hero-description {
+        font-size: 22px;
+        margin-right: 100px;
+    }
+
+    /* About story */
+    .about-story-container {
+        gap: 30px;
+    }
+
+    .about-story-heading {
+        font-size: 32px;
+    }
+
+    .about-story-left p {
+        font-size: 17px;
+    }
+
+    /* Mission and vision */
+    .about-guide-section,
+    .about-values-section {
+        padding: 60px;
+    }
+
+    .about-guide-box-1,
+    .about-guide-box-2 {
+        padding: 30px;
+    }
+
+    /* Values */
+    .about-values-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Details */
+    .about-difference-in-details-section {
+        padding: 60px;
+    }
+
+    .about-details-container {
+        gap: 35px;
+    }
+
+    .about-details-heading {
+        font-size: 30px;
+    }
+
+    /* Services hero */
+    .services-hero {
+        padding: 55px 60px 80px;
+    }
+
+    .services-hero-title {
+        font-size: 50px;
+        line-height: 1.2;
+    }
+
+    .services-hero-description {
+        font-size: 18px;
+    }
+
+    /* Services cards */
+    .services-care-section {
+        padding: 50px 35px 70px;
+    }
+
+    .services-cards-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 60px 30px 30px;
+    }
+
+    .footer-container {
+        gap: 35px;
+    }
+
+    .footer-col {
+        min-width: 180px;
+    }
+
+    .brand-col {
+        min-width: 240px;
+    }
+
+}
+
+
+/* =========================================
+   12. MOBILE RESPONSIVENESS
+   Screens up to 768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* =====================================
+       NAVIGATION
+    ====================================== */
+
+    .navbar {
+        position: relative;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        height: 42px;
+    }
+
+    .logo img {
+        height: 42px;
+        transform: scale(2.8);
+        transform-origin: left center;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide navigation links by default */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+
+        width: 100%;
+        gap: 0;
+        padding-top: 15px;
+    }
+
+    /* Show menu when JavaScript adds active class */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 5px;
+        font-size: 15px;
+        border-bottom: 1px solid #e8eef2;
+    }
+
+    .nav-links a.active {
+        border-bottom: 2px solid #0d263e;
+    }
+
+    .nav-links a.btn-book {
+        text-align: center;
+        margin-top: 12px;
+        padding: 13px;
+        border-radius: 8px;
+    }
+
+
+    /* =====================================
+       ABOUT HERO
+    ====================================== */
+
+    .about-hero {
+        padding: 45px 25px 60px;
+    }
+
+    .about-hero-page-label {
+        font-size: 13px;
+        margin-bottom: 35px;
+        word-spacing: 5px;
+    }
+
+    .about-hero-title {
+        font-size: clamp(36px, 8vw, 50px);
+        line-height: 1.15;
+    }
+
+    .about-hero-description {
+        font-size: 17px;
+        line-height: 1.6;
+        margin-right: 0;
+        padding-top: 20px;
+    }
+
+
+    /* =====================================
+       ABOUT STORY
+    ====================================== */
+
+    .about-story-section {
+        padding: 45px 25px;
+    }
+
+    .about-story-container {
+        flex-direction: column;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .about-story-left,
+    .about-story-right {
+        width: 100%;
+    }
+
+    .about-story-eyebrow {
+        font-size: 13px;
+    }
+
+    .about-story-heading {
+        font-size: 30px;
+    }
+
+    .about-story-heading br {
+        display: none;
+    }
+
+    .about-story-left p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .about-story-right img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    /* =====================================
+       MISSION AND VISION
+    ====================================== */
+
+    .about-guide-section {
+        padding: 45px 25px;
+    }
+
+    .about-guide-heading {
+        font-size: 27px;
+    }
+
+    .about-guide-container {
+        display: block;
+    }
+
+    .about-guide-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-guide-box-1,
+    .about-guide-box-2 {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .about-guide-box-1 h3,
+    .about-guide-box-2 h3 {
+        font-size: 21px;
+        margin-bottom: 15px;
+    }
+
+
+    /* =====================================
+       ABOUT VALUES
+    ====================================== */
+
+    .about-values-section {
+        padding: 45px 25px;
+    }
+
+    .about-values-heading {
+        font-size: 27px;
+    }
+
+    .about-values-box {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .about-values-card {
+        padding: 25px;
+    }
+
+    .about-values-card h3 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .about-values-box-mini-heading {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+
+    /* =====================================
+       DIFFERENCE IN THE DETAILS
+    ====================================== */
+
+    .about-difference-in-details-section {
+        padding: 45px 25px;
+    }
+
+    .about-details-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-details-left,
+    .about-details-right {
+        width: 100%;
+    }
+
+    .about-details-left img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-details-heading {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .about-details-item {
+        margin-bottom: 22px;
+    }
+
+    .about-details-item h3 {
+        font-size: 17px;
+    }
+
+    .about-details-item p {
+        font-size: 15px;
+    }
+
+
+    /* =====================================
+       SERVICES HERO
+    ====================================== */
+
+    .services-hero {
+        padding: 45px 25px 60px;
+    }
+
+    .services-hero-page-label {
+        font-size: 13px;
+        margin-bottom: 35px;
+        word-spacing: 5px;
+    }
+
+    .services-hero-title {
+        font-size: clamp(36px, 8vw, 48px);
+        line-height: 1.15;
+    }
+
+    .services-hero-description {
+        font-size: 16px;
+        line-height: 1.6;
+        padding-top: 20px;
+    }
+
+
+    /* =====================================
+       SERVICES CARDS
+    ====================================== */
+
+    .services-care-section {
+        padding: 45px 25px 60px;
+    }
+
+    .services-care-heading {
+        font-size: 27px;
+    }
+
+    .services-care-description {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .services-cards-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .services-card {
+        min-height: 270px;
+        padding: 22px;
+    }
+
+    .services-card h3 {
+        font-size: 19px;
+    }
+
+    .services-card p {
+        font-size: 14px;
+    }
+
+
+    /* =====================================
+       FOOTER
+    ====================================== */
+
+    .site-footer {
+        padding: 50px 25px 25px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 35px;
+        padding-bottom: 40px;
+    }
+
+    .footer-col,
+    .brand-col {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Brand section */
+    .brand-col {
+        padding-bottom: 25px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .footer-logo {
+        padding: 10px 15px;
+        margin-bottom: 20px;
+    }
+
+    .footer-logo img {
+        height: 65px;
+        max-width: 200px;
+    }
+
+    .brand-tagline {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /* Footer headings */
+    .footer-col h3 {
+        font-size: 17px;
+        margin-bottom: 18px;
+    }
+
+    /* Footer links */
+    .footer-links li {
+        margin-bottom: 13px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+
+    /* Contact information */
+    .contact-col p {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+
+    /* Copyright */
+    .footer-bottom {
+        padding-top: 20px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =========================================
+   13. SMALL MOBILE SCREENS
+   Screens up to 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* About hero */
+    .about-hero {
+        padding: 40px 20px 50px;
+    }
+
+    .about-hero-title {
+        font-size: 36px;
+    }
+
+    .about-hero-description {
+        font-size: 16px;
+    }
+
+    /* About sections */
+    .about-story-section,
+    .about-guide-section,
+    .about-values-section,
+    .about-difference-in-details-section {
+        padding: 40px 20px;
+    }
+
+    .about-story-heading {
+        font-size: 27px;
+    }
+
+    .about-guide-heading,
+    .about-values-heading {
+        font-size: 24px;
+    }
+
+    .about-details-heading {
+        font-size: 25px;
+    }
+
+
+    /* Services hero */
+    .services-hero {
+        padding: 40px 20px 50px;
+    }
+
+    .services-hero-title {
+        font-size: 36px;
+    }
+
+    .services-hero-description {
+        font-size: 15px;
+    }
+
+
+    /* Services section */
+    .services-care-section {
+        padding: 40px 20px 50px;
+    }
+
+    .services-care-heading {
+        font-size: 24px;
+    }
+
+    /* One card per row on small screens */
+    .services-cards-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .services-card {
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    .services-card h3 {
+        font-size: 20px;
+    }
+
+
+    /* Footer */
+    .site-footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-logo {
+        padding: 9px 13px;
+    }
+
+    .footer-logo img {
+        height: 55px;
+        max-width: 180px;
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+
+}
